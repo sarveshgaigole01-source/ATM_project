@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Change PIN</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Change PIN</h2>
+
+{% if error %}
+
+<div class="error">
+
+{{ error }}
+
+</div>
+
+{% endif %}
+
+<form method="POST">
+
+<input
+type="password"
+name="old_pin"
+placeholder="Old PIN"
+maxlength="4"
+required>
+
+<br><br>
+
+<input
+type="password"
+name="new_pin"
+placeholder="New PIN"
+maxlength="4"
+required>
+
+<br><br>
+
+<button>
+
+Change PIN
+
+</button>
+
+</form>
+
+<br>
+
+<a href="/dashboard">
+
+<button>
+
+Back
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>

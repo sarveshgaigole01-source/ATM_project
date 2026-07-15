@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Withdraw</title>
+ 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Withdraw Money</h2>
+
+{% if error %}
+<div class="error">
+{{ error }}
+</div>
+{% endif %}
+
+<form method="POST">
+
+<input
+type="number"
+name="amount"
+placeholder="Enter Amount"
+required>
+
+<br><br>
+
+<button>
+Withdraw
+</button>
+
+</form>
+
+<br>
+
+<a href="/dashboard">
+
+<button>
+Back
+</button>
+
+</a>
+
+</div>
+
+</body>
+</html>

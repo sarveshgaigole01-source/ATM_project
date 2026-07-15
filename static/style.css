@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("atm.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+}
+
+.box{
+
+    width:430px;
+
+    margin:60px auto;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 0 30px rgba(0,0,0,.5);
+
+}
+
+h1{
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    margin-bottom:25px;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    margin-top:10px;
+
+    font-size:16px;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0077ff;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0056d6;
+
+    transform:scale(1.03);
+
+}
+
+.logout{
+
+    background:#ff3b3b;
+
+}
+
+.logout:hover{
+
+    background:#d60000;
+
+}
+
+.error{
+
+    background:#ffdddd;
+
+    color:red;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-bottom:15px;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
